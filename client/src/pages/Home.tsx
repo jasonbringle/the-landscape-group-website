@@ -22,16 +22,16 @@ export default function Home() {
     {
       id: 1,
       title: "Side Yard Transformation",
-      before: "/manus-storage/601844335_122108511939161748_1046800187457277787_n.jpg",
-      after: "/manus-storage/603914981_122108511957161748_2005798188627644136_n.jpg",
+      before: "/local-images/project1-before.jpg",
+      after: "/local-images/project1-after.jpg",
       category: "Yard Maintenance",
       description: "Complete cleanup and organization of a neglected side yard space"
     },
     {
       id: 2,
       title: "Front Yard Landscape Design",
-      before: "/manus-storage/605153350_122108511945161748_1069371217366651796_n.jpg",
-      after: "/manus-storage/606868275_122110270755161748_5308952262128963580_n.jpg",
+      before: "/local-images/project2-before.jpg",
+      after: "/local-images/project2-after.jpg",
       category: "Landscape Design",
       description: "Professional front yard transformation with improved plantings and layout"
     }
